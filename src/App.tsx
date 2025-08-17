@@ -4,7 +4,7 @@ import Calendar from './Calendar'
 function App() {
   return (
     <div className="App">
-      <Calendar value={dayjs()} />
+      <Calendar value={dayjs()} locale="en" />
     </div>
   )
 }
